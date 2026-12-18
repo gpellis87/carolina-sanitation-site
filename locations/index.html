@@ -24,19 +24,73 @@
   <meta name="twitter:title" content="Portable Restroom Rental Locations | Carolina Sanitation">
   <meta name="twitter:description" content="Browse Carolina Sanitation portable restroom rental service areas across Union, Mecklenburg, Cabarrus, Gaston, and Anson counties in North Carolina.">
   <meta name="twitter:image" content="https://carolinasanitationnc.com/assets/images/IMG_5203.JPEG">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" href="/assets/fonts/bricolage-grotesque-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plus-jakarta-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    @font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:200 800;font-display:swap;src:url(/assets/fonts/bricolage-grotesque-var.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+    @font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:200 800;font-display:swap;src:url(/assets/fonts/plus-jakarta-sans-var.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+  </style>
   <style>
     :root{--navy:#0b2a4a;--navy-deep:#071b2e;--blue:#1d6fc4;--off-white:#f7f9fb;--text-mid:#2c4a63;--white:#fff;--fh:'Bricolage Grotesque',sans-serif;--fb:'Plus Jakarta Sans',sans-serif}
     *{box-sizing:border-box;margin:0;padding:0}body{font-family:var(--fb);line-height:1.6;color:var(--navy);background:var(--off-white)}a{text-decoration:none;color:inherit}.wrap{max-width:1100px;margin:0 auto;padding:0 24px}.nav{background:#fff;border-bottom:1px solid rgba(11,42,74,.08)}.nav .wrap{height:74px;display:flex;align-items:center;justify-content:space-between}.logo{font-family:var(--fh);font-weight:800;color:var(--navy)}.btn{display:inline-flex;border-radius:999px;background:var(--blue);color:#fff;padding:11px 18px;font-weight:800}.hero{background:linear-gradient(140deg,var(--navy-deep),var(--navy));color:#fff;padding:58px 0}.hero h1{font-family:var(--fh);font-size:clamp(34px,6vw,58px);line-height:1.05;margin-bottom:12px}.hero p{color:rgba(255,255,255,.78);max-width:720px}.section{padding:46px 0 70px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.card{display:block;background:#fff;border:1px solid rgba(11,42,74,.1);border-radius:10px;padding:16px 18px;font-weight:800;color:var(--navy);box-shadow:0 2px 8px rgba(11,42,74,.06)}.card:hover{border-color:var(--blue);color:var(--blue)}.county{background:#daf0fb}.section h2{font-family:var(--fh);font-size:26px;margin:0 0 18px}.section p{color:var(--text-mid);margin-bottom:24px}footer{padding:28px 0;background:var(--navy-deep);color:rgba(255,255,255,.68);font-size:14px}footer a{color:#fff;font-weight:700}
+  
+  /* SHARED SITE NAV (matches homepage + location pages) */
+  #nav a,#nav-drawer a{text-decoration:none}
+  #nav{position:sticky;top:0;z-index:100;background:#fff;border-bottom:1px solid rgba(11,42,74,.07);height:74px;transition:height .3s,box-shadow .3s}
+  #nav.scrolled{height:60px;box-shadow:0 4px 16px rgba(11,42,74,.10),0 2px 6px rgba(11,42,74,.07)}
+  #nav .nav-wrap{max-width:1160px;margin:0 auto;padding:0 24px;height:100%}
+  #nav .nav-inner{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
+  #nav .nav-logo{display:flex;align-items:center;flex-shrink:0}
+  #nav .nav-links{display:flex;align-items:center;gap:2px;flex:1;list-style:none}
+  #nav .nav-links a{font-size:14px;font-weight:500;color:#2c4a63;padding:7px 14px;border-radius:100px;transition:all .18s}
+  #nav .nav-links a:hover{color:#1d6fc4;background:rgba(29,111,196,.06)}
+  #nav .nav-right{display:flex;align-items:center;gap:12px;flex-shrink:0}
+  #nav .nav-phone{display:flex;align-items:center;gap:6px;font-size:14px;font-weight:600;color:#0b2a4a}
+  #nav .nav-phone svg{color:#1d6fc4}
+  #nav .nav-phone:hover{color:#1d6fc4}
+  #nav .nav-book{display:inline-flex;align-items:center;padding:11px 22px;border-radius:100px;font-size:14px;font-weight:600;color:#fff;background:linear-gradient(135deg,#1d6fc4,#0b2a4a);box-shadow:0 4px 14px rgba(29,111,196,.35);transition:all .2s}
+  #nav .nav-book:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(29,111,196,.45)}
+  #nav .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:7px;background:none;border:none}
+  #nav .hamburger span{display:block;width:22px;height:2px;background:#0b2a4a;border-radius:2px}
+  #nav-drawer{display:none;position:fixed;top:74px;left:0;right:0;background:#fff;padding:20px 24px 28px;box-shadow:0 4px 16px rgba(11,42,74,.10);z-index:99;flex-direction:column;gap:4px}
+  #nav-drawer a{font-size:16px;font-weight:500;color:#0b2a4a;padding:12px 0;border-bottom:1px solid rgba(11,42,74,.06)}
+  #nav-drawer .drawer-phone{color:#1d6fc4;font-weight:700}
+  #nav-backdrop{display:none;position:fixed;inset:0;background:rgba(11,42,74,.35);z-index:98}
+  #nav-drawer.open{display:flex}
+  #nav-backdrop.open{display:block}
+  @media (max-width:768px){#nav{height:60px}#nav-drawer{top:60px}#nav .nav-links,#nav .nav-phone{display:none}#nav .hamburger{display:flex}}
   </style>
   <link rel="stylesheet" href="../assets/accessibility.css">
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d1ed7284c82640719da48457ffcddeea"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
-<nav class="nav" aria-label="Main navigation"><div class="wrap"><a class="logo" href="/">Carolina Sanitation</a><a class="btn" href="../book.html">Book Now</a></div></nav>
+<nav id="nav" aria-label="Main navigation">
+  <div class="nav-wrap">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo" aria-label="Carolina Sanitation home">
+        <img src="/assets/images/logo-mark.webp" alt="Carolina Sanitation logo" style="height:38px;width:auto;max-width:210px;display:block;object-fit:contain;" width="420" height="101">
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="/#services">Services</a></li>
+        <li><a href="/#areas">Locations</a></li>
+        <li><a href="/#faq">FAQ</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="tel:7049561182" class="nav-phone" aria-label="Call 704-956-1182"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.06 2.18 2 2 0 012.03 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>704-956-1182</a>
+        <a href="/book.html" class="nav-book">Book Now</a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </div>
+</nav>
+<div id="nav-drawer" role="dialog" aria-label="Mobile menu" aria-hidden="true">
+  <a href="tel:7049561182" class="drawer-phone">704-956-1182</a>
+  <a href="/#services">Services</a>
+  <a href="/#areas">Locations</a>
+  <a href="/book.html">Book Now</a>
+</div>
+<div id="nav-backdrop" aria-hidden="true"></div>
 <header class="hero"><div class="wrap"><h1>Service Areas</h1><p>Portable restroom rentals for construction sites, events, and long-term placements across the greater Charlotte area.</p></div></header>
 <main id="main-content" tabindex="-1" class="section">
   <div class="wrap">
@@ -55,6 +109,17 @@
   </div>
 </main>
 <footer><div class="wrap">&copy; 2026 Carolina Sanitation &middot; <a href="../privacy-policy.html">Privacy Policy</a> &middot; <a href="../accessibility-statement.html">Accessibility Statement</a> &middot; <a href="../book.html">Book Now</a></div></footer>
+<script>
+  (function(){
+    var nav=document.getElementById('nav'),ham=document.getElementById('hamburger'),drawer=document.getElementById('nav-drawer'),backdrop=document.getElementById('nav-backdrop');
+    window.addEventListener('scroll',function(){nav.classList.toggle('scrolled',window.scrollY>40)},{passive:true});
+    function toggleMenu(open){drawer.classList.toggle('open',open);drawer.setAttribute('aria-hidden',String(!open));backdrop.classList.toggle('open',open);ham.setAttribute('aria-expanded',open);ham.setAttribute('aria-label',open?'Close menu':'Open menu');}
+    ham.addEventListener('click',function(){toggleMenu(!drawer.classList.contains('open'))});
+    backdrop.addEventListener('click',function(){toggleMenu(false)});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape')toggleMenu(false)});
+    drawer.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){toggleMenu(false)})});
+  })();
+</script>
 <script src="../assets/accessibility.js" defer></script>
 </body>
 </html>

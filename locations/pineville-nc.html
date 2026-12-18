@@ -24,9 +24,12 @@
   <meta name="twitter:title" content="Porta-John Rental in Pineville, NC | Carolina Sanitation">
   <meta name="twitter:description" content="Portable restroom rentals in Pineville, NC (Mecklenburg County). Construction from $115/mo, no delivery fees. Weekend events from $165. Call 704-956-1182.">
   <meta name="twitter:image" content="https://carolinasanitationnc.com/assets/images/IMG_5203.JPEG">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" href="/assets/fonts/bricolage-grotesque-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plus-jakarta-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    @font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:200 800;font-display:swap;src:url(/assets/fonts/bricolage-grotesque-var.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+    @font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:200 800;font-display:swap;src:url(/assets/fonts/plus-jakarta-sans-var.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+  </style>
   <style>
   *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
   :root{
@@ -210,7 +213,7 @@
   <div class="wrap">
     <div class="nav-inner">
       <a href="/" class="nav-logo" aria-label="Carolina Sanitation home">
-        <img src="../assets/images/logo-mark.png" alt="Carolina Sanitation logo" style="height:38px;width:auto;max-width:210px;display:block;object-fit:contain;">
+        <img src="../assets/images/logo-mark.webp" alt="Carolina Sanitation logo" style="height:38px;width:auto;max-width:210px;display:block;object-fit:contain;" width="420" height="101">
       </a>
       <ul class="nav-links" role="list">
         <li><a href="/#services">Services</a></li>
@@ -361,7 +364,7 @@
       <div class="foot-brand">
         <div class="foot-logo">
           <div style="background:#fff;border-radius:8px;padding:6px 14px;display:inline-block;box-shadow:0 1px 6px rgba(0,0,0,.15);">
-            <img src="../assets/images/logo-mark.png" alt="Carolina Sanitation" style="height:32px;width:auto;display:block;">
+            <img src="../assets/images/logo-mark.webp" alt="Carolina Sanitation" style="height:32px;width:auto;display:block;" width="420" height="101">
           </div>
         </div>
         <p class="foot-tagline">Portable restroom rentals for construction sites, weekend events, and permanent placements throughout the greater Charlotte, NC area.</p>
@@ -414,11 +417,13 @@
   window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 40), {passive: true});
   function toggleMenu(open) {
     drawer.classList.toggle('open', open);
+    drawer.setAttribute('aria-hidden', String(!open));
     backdrop.classList.toggle('open', open);
     hamburger.setAttribute('aria-expanded', open);
   }
   hamburger.addEventListener('click', () => toggleMenu(!drawer.classList.contains('open')));
   backdrop.addEventListener('click', () => toggleMenu(false));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') toggleMenu(false); });
 </script>
 <script src="../assets/accessibility.js" defer></script>
 </body>
