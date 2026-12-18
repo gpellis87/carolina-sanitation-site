@@ -3,6 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#0b2a4a">
   <title>Porta-John &amp; Portable Restroom Rental | Charlotte Area, NC | Carolina Sanitation</title>
   <meta name="description" content="Porta-john and portable restroom rentals serving Monroe, NC, Charlotte, Gastonia, Concord, and the greater Charlotte area. Construction from $115/month — no delivery fees. Events from $165. Call 704-956-1182.">
   <link rel="canonical" href="https://carolinasanitationnc.com/">
@@ -20,6 +24,7 @@
   <meta name="twitter:title" content="Porta-John Rental Monroe, NC &amp; Charlotte Area | Carolina Sanitation">
   <meta name="twitter:description" content="Clean portable restroom rentals in Monroe, NC and the greater Charlotte area. Construction $115/month, events $165.">
   <meta name="twitter:image" content="https://carolinasanitationnc.com/assets/images/IMG_5203.JPEG">
+  <meta property="og:locale" content="en_US">
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -30,69 +35,149 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@graph": [{
-      "@type": ["LocalBusiness", "PortableToiletSupplier"],
-      "name": "Carolina Sanitation",
-      "telephone": "+17049561182",
-      "url": "https://carolinasanitationnc.com",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Monroe",
-        "addressRegion": "NC",
-        "addressCountry": "US"
+    "@graph": [
+      {
+        "@id": "https://carolinasanitationnc.com/#business",
+        "@type": [
+          "LocalBusiness",
+          "PortableToiletSupplier"
+        ],
+        "name": "Carolina Sanitation",
+        "telephone": "+17049561182",
+        "url": "https://carolinasanitationnc.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Monroe",
+          "addressRegion": "NC",
+          "addressCountry": "US"
+        },
+        "areaServed": [
+          "Monroe, NC",
+          "Indian Trail, NC",
+          "Waxhaw, NC",
+          "Matthews, NC",
+          "Mint Hill, NC",
+          "Wesley Chapel, NC",
+          "Stallings, NC",
+          "Lake Park, NC",
+          "Mineral Springs, NC",
+          "Marvin, NC",
+          "Weddington, NC",
+          "Wingate, NC",
+          "Charlotte, NC",
+          "Huntersville, NC",
+          "Cornelius, NC",
+          "Davidson, NC",
+          "Pineville, NC",
+          "Concord, NC",
+          "Kannapolis, NC",
+          "Harrisburg, NC",
+          "Midland, NC",
+          "Mount Pleasant, NC",
+          "Gastonia, NC",
+          "Belmont, NC",
+          "Mount Holly, NC",
+          "Cramerton, NC",
+          "Lowell, NC",
+          "Stanley, NC",
+          "Union County, NC",
+          "Mecklenburg County, NC",
+          "Cabarrus County, NC",
+          "Gaston County, NC",
+          "Anson County, NC"
+        ],
+        "priceRange": "$115–$165",
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "07:00",
+          "closes": "19:00"
+        },
+        "makesOffer": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Construction Portable Toilet Rental",
+              "description": "Monthly porta-john rental for construction sites with no delivery or pickup fees. 4-month minimum."
+            },
+            "price": "115",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Event Portable Restroom Rental",
+              "description": "Weekend portable restroom rental for birthday parties, outdoor events, and gatherings."
+            },
+            "price": "165",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Permanent Portable Restroom Placement",
+              "description": "Long-term portable restroom placement for rural properties and ongoing needs."
+            }
+          }
+        ]
       },
-      "areaServed": [
-        "Monroe, NC","Indian Trail, NC","Waxhaw, NC","Matthews, NC",
-        "Mint Hill, NC","Wesley Chapel, NC","Stallings, NC","Lake Park, NC",
-        "Mineral Springs, NC","Marvin, NC","Weddington, NC","Wingate, NC","Marshville, NC",
-        "Charlotte, NC","Huntersville, NC","Cornelius, NC","Davidson, NC","Pineville, NC","Ballantyne, NC",
-        "Concord, NC","Kannapolis, NC","Harrisburg, NC","Midland, NC","Mount Pleasant, NC",
-        "Gastonia, NC","Belmont, NC","Mount Holly, NC","Cramerton, NC","Lowell, NC","Stanley, NC",
-        "Wadesboro, NC",
-        "Union County, NC","Mecklenburg County, NC","Cabarrus County, NC","Gaston County, NC","Anson County, NC"
-      ],
-      "priceRange": "$115–$165",
-      "openingHoursSpecification": {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
-        "opens": "07:00",
-        "closes": "19:00"
-      },
-      "makesOffer": [
-        {"@type": "Offer","itemOffered": {"@type": "Service","name": "Construction Portable Toilet Rental","description": "Monthly porta-john rental for construction sites with no delivery or pickup fees. 4-month minimum."},"price": "115","priceCurrency": "USD"},
-        {"@type": "Offer","itemOffered": {"@type": "Service","name": "Event Portable Restroom Rental","description": "Weekend portable restroom rental for birthday parties, outdoor events, and gatherings."},"price": "165","priceCurrency": "USD"},
-        {"@type": "Offer","itemOffered": {"@type": "Service","name": "Permanent Portable Restroom Placement","description": "Long-term portable restroom placement for rural properties and ongoing needs."}}
-      ]
-    },{
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "How much does it cost to rent a porta-john in the greater Charlotte area?",
-          "acceptedAnswer": {"@type": "Answer","text": "Carolina Sanitation offers construction site portable restroom rentals starting at $115 per unit per month with no delivery or pickup fees (4-month minimum). Weekend event rentals are $165 for the weekend plus applicable sales tax."}
-        },
-        {
-          "@type": "Question",
-          "name": "Do you charge delivery or pickup fees for construction rentals?",
-          "acceptedAnswer": {"@type": "Answer","text": "No. Our construction rental rate of $115 per unit per month includes delivery and pickup at no extra charge, as long as the unit is kept for the 4-month minimum."}
-        },
-        {
-          "@type": "Question",
-          "name": "What areas do you serve?",
-          "acceptedAnswer": {"@type": "Answer","text": "We serve the greater Charlotte, NC area including Union County, Mecklenburg County, Cabarrus County, Gaston County, and Anson County. Cities include Monroe, Indian Trail, Waxhaw, Charlotte, Gastonia, Concord, Kannapolis, Matthews, Mint Hill, Huntersville, and many more."}
-        },
-        {
-          "@type": "Question",
-          "name": "Can I book a porta-john online for a party or event?",
-          "acceptedAnswer": {"@type": "Answer","text": "Yes. Event rentals can be requested directly on our booking page for $165 for the weekend plus applicable sales tax. Submit your event date and address, we'll confirm by phone, and payment is collected at delivery or pickup."}
-        },
-        {
-          "@type": "Question",
-          "name": "How far in advance should I book a portable restroom?",
-          "acceptedAnswer": {"@type": "Answer","text": "For weekend events we recommend booking at least 3–5 days in advance to ensure availability. For construction site rentals, contact us as early as possible to schedule delivery around your project start date."}
-        }
-      ]
-    }]
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How much does it cost to rent a porta-john in the greater Charlotte area?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Carolina Sanitation offers construction site portable restroom rentals starting at $115 per unit per month with no delivery or pickup fees (4-month minimum). Weekend event rentals are $165 for the weekend plus applicable sales tax."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you charge delivery or pickup fees for construction rentals?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Our construction rental rate of $115 per unit per month includes delivery and pickup — no extra charges. The only requirement is a 4-month minimum commitment."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What areas do you deliver porta-johns to?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We serve the greater Charlotte, NC area including Union County (Monroe, Indian Trail, Waxhaw, Wesley Chapel, Stallings), Mecklenburg County (Charlotte, Huntersville, Matthews, Mint Hill, Cornelius, Davidson), Cabarrus County (Concord, Kannapolis, Harrisburg), Gaston County (Gastonia, Belmont, Mount Holly), and Anson County."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I book and pay for a porta-john online for my event?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can request a weekend event rental online for $165 for the weekend plus applicable sales tax — just submit your event date and delivery address, and we'll confirm by phone or text. Payment is collected at delivery or pickup, no online payment required."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How far in advance should I book a portable restroom?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For weekend events, we recommend booking at least 3–5 days in advance to ensure availability. For construction site rentals, contact us as early as possible — ideally a week or more before your project start date — so we can schedule delivery to fit your timeline."
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
 
@@ -401,13 +486,16 @@
       border-top: 1px solid rgba(11,42,74,.07);
       transform: translateY(-8px);
       opacity: 0;
-      transition: all .22s var(--ease);
+      transition: opacity .22s var(--ease), transform .22s var(--ease), visibility 0s linear .22s;
+      visibility: hidden;
       pointer-events: none;
     }
     #nav-drawer.open {
       transform: translateY(0);
       opacity: 1;
       pointer-events: auto;
+      visibility: visible;
+      transition: opacity .22s var(--ease), transform .22s var(--ease), visibility 0s;
     }
     #nav-drawer a {
       display: flex;
@@ -660,10 +748,12 @@
       flex-shrink: 0;
       color: var(--blue);
     }
-    .trust-sep {
+    .trust-item + .trust-item::before {
+      content: '';
       width: 1px; height: 18px;
       background: rgba(11,42,74,.12);
       flex-shrink: 0;
+      margin-right: 20px;
     }
 
     /* ============================================================
@@ -1224,7 +1314,7 @@
       .footer-bottom { flex-direction: column; text-align: center; }
       body { padding-bottom: 68px; }
       #mob-bar { display: flex; gap: 10px; }
-      .trust-sep { display: none; }
+      .trust-item + .trust-item::before { display: none; }
       .trust-list { flex-direction: column; align-items: flex-start; gap: 8px; padding: 0 8px; }
       .trust-item { font-size: 13px; gap: 8px; }
       #trust { padding: 18px 0; }
@@ -1244,7 +1334,7 @@
 <!-- ════════════════════════════════════
      NAV
 ════════════════════════════════════ -->
-<nav id="nav" role="navigation" aria-label="Main navigation">
+<nav id="nav" aria-label="Main navigation">
   <div class="wrap">
     <div class="nav-inner">
 
@@ -1351,21 +1441,18 @@
         </div>
         Clean Units
       </li>
-      <div class="trust-sep" aria-hidden="true"></div>
       <li class="trust-item">
         <div class="trust-icon" aria-hidden="true">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
         </div>
         Dependable Weekly Service
       </li>
-      <div class="trust-sep" aria-hidden="true"></div>
       <li class="trust-item">
         <div class="trust-icon" aria-hidden="true">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
         </div>
         No Delivery Fees
       </li>
-      <div class="trust-sep" aria-hidden="true"></div>
       <li class="trust-item">
         <div class="trust-icon" aria-hidden="true">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
@@ -1581,40 +1668,40 @@
       <p class="subtext">We deliver portable restrooms across Union County, Mecklenburg County, Cabarrus County, Gaston County, and Anson County — and the cities and towns within them.</p>
     </div>
 
-    <div class="chips" role="list">
-      <a href="/locations/union-county-nc.html"       class="chip county" role="listitem">📍 Union County, NC</a>
-      <a href="/locations/mecklenburg-county-nc.html" class="chip county" role="listitem">📍 Mecklenburg County, NC</a>
-      <a href="/locations/cabarrus-county-nc.html"    class="chip county" role="listitem">📍 Cabarrus County, NC</a>
-      <a href="/locations/gaston-county-nc.html"      class="chip county" role="listitem">📍 Gaston County, NC</a>
-      <a href="/locations/anson-county-nc.html"       class="chip county" role="listitem">📍 Anson County, NC</a>
-      <a href="/locations/monroe-nc.html"             class="chip" role="listitem">Monroe</a>
-      <a href="/locations/indian-trail-nc.html"       class="chip" role="listitem">Indian Trail</a>
-      <a href="/locations/waxhaw-nc.html"             class="chip" role="listitem">Waxhaw</a>
-      <a href="/locations/wesley-chapel-nc.html"      class="chip" role="listitem">Wesley Chapel</a>
-      <a href="/locations/stallings-nc.html"          class="chip" role="listitem">Stallings</a>
-      <a href="/locations/weddington-nc.html"         class="chip" role="listitem">Weddington</a>
-      <a href="/locations/marvin-nc.html"             class="chip" role="listitem">Marvin</a>
-      <a href="/locations/lake-park-nc.html"          class="chip" role="listitem">Lake Park</a>
-      <a href="/locations/mineral-springs-nc.html"    class="chip" role="listitem">Mineral Springs</a>
-      <a href="/locations/wingate-nc.html"            class="chip" role="listitem">Wingate</a>
-      <a href="/locations/charlotte-nc.html"          class="chip" role="listitem">Charlotte</a>
-      <a href="/locations/huntersville-nc.html"       class="chip" role="listitem">Huntersville</a>
-      <a href="/locations/matthews-nc.html"           class="chip" role="listitem">Matthews</a>
-      <a href="/locations/mint-hill-nc.html"          class="chip" role="listitem">Mint Hill</a>
-      <a href="/locations/cornelius-nc.html"          class="chip" role="listitem">Cornelius</a>
-      <a href="/locations/davidson-nc.html"           class="chip" role="listitem">Davidson</a>
-      <a href="/locations/pineville-nc.html"          class="chip" role="listitem">Pineville</a>
-      <a href="/locations/concord-nc.html"            class="chip" role="listitem">Concord</a>
-      <a href="/locations/kannapolis-nc.html"         class="chip" role="listitem">Kannapolis</a>
-      <a href="/locations/harrisburg-nc.html"         class="chip" role="listitem">Harrisburg</a>
-      <a href="/locations/midland-nc.html"            class="chip" role="listitem">Midland</a>
-      <a href="/locations/mount-pleasant-nc.html"     class="chip" role="listitem">Mount Pleasant</a>
-      <a href="/locations/gastonia-nc.html"           class="chip" role="listitem">Gastonia</a>
-      <a href="/locations/belmont-nc.html"            class="chip" role="listitem">Belmont</a>
-      <a href="/locations/mount-holly-nc.html"        class="chip" role="listitem">Mount Holly</a>
-      <a href="/locations/cramerton-nc.html"          class="chip" role="listitem">Cramerton</a>
-      <a href="/locations/lowell-nc.html"             class="chip" role="listitem">Lowell</a>
-      <a href="/locations/stanley-nc.html"            class="chip" role="listitem">Stanley</a>
+    <div class="chips">
+      <a href="/locations/union-county-nc.html"       class="chip county">📍 Union County, NC</a>
+      <a href="/locations/mecklenburg-county-nc.html" class="chip county">📍 Mecklenburg County, NC</a>
+      <a href="/locations/cabarrus-county-nc.html"    class="chip county">📍 Cabarrus County, NC</a>
+      <a href="/locations/gaston-county-nc.html"      class="chip county">📍 Gaston County, NC</a>
+      <a href="/locations/anson-county-nc.html"       class="chip county">📍 Anson County, NC</a>
+      <a href="/locations/monroe-nc.html"             class="chip">Monroe</a>
+      <a href="/locations/indian-trail-nc.html"       class="chip">Indian Trail</a>
+      <a href="/locations/waxhaw-nc.html"             class="chip">Waxhaw</a>
+      <a href="/locations/wesley-chapel-nc.html"      class="chip">Wesley Chapel</a>
+      <a href="/locations/stallings-nc.html"          class="chip">Stallings</a>
+      <a href="/locations/weddington-nc.html"         class="chip">Weddington</a>
+      <a href="/locations/marvin-nc.html"             class="chip">Marvin</a>
+      <a href="/locations/lake-park-nc.html"          class="chip">Lake Park</a>
+      <a href="/locations/mineral-springs-nc.html"    class="chip">Mineral Springs</a>
+      <a href="/locations/wingate-nc.html"            class="chip">Wingate</a>
+      <a href="/locations/charlotte-nc.html"          class="chip">Charlotte</a>
+      <a href="/locations/huntersville-nc.html"       class="chip">Huntersville</a>
+      <a href="/locations/matthews-nc.html"           class="chip">Matthews</a>
+      <a href="/locations/mint-hill-nc.html"          class="chip">Mint Hill</a>
+      <a href="/locations/cornelius-nc.html"          class="chip">Cornelius</a>
+      <a href="/locations/davidson-nc.html"           class="chip">Davidson</a>
+      <a href="/locations/pineville-nc.html"          class="chip">Pineville</a>
+      <a href="/locations/concord-nc.html"            class="chip">Concord</a>
+      <a href="/locations/kannapolis-nc.html"         class="chip">Kannapolis</a>
+      <a href="/locations/harrisburg-nc.html"         class="chip">Harrisburg</a>
+      <a href="/locations/midland-nc.html"            class="chip">Midland</a>
+      <a href="/locations/mount-pleasant-nc.html"     class="chip">Mount Pleasant</a>
+      <a href="/locations/gastonia-nc.html"           class="chip">Gastonia</a>
+      <a href="/locations/belmont-nc.html"            class="chip">Belmont</a>
+      <a href="/locations/mount-holly-nc.html"        class="chip">Mount Holly</a>
+      <a href="/locations/cramerton-nc.html"          class="chip">Cramerton</a>
+      <a href="/locations/lowell-nc.html"             class="chip">Lowell</a>
+      <a href="/locations/stanley-nc.html"            class="chip">Stanley</a>
     </div>
   </div>
 </section>
@@ -1629,55 +1716,55 @@
       <h2 class="h2">Common Questions About Porta-John Rentals</h2>
     </div>
 
-    <div style="display:flex;flex-direction:column;gap:0;" itemscope itemtype="https://schema.org/FAQPage">
+    <div style="display:flex;flex-direction:column;gap:0;">
 
-      <details style="border-bottom:1px solid rgba(11,42,74,.1);padding:20px 0;" itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
-        <summary style="font-family:var(--fh);font-size:17px;font-weight:700;color:var(--navy);cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;" itemprop="name">
+      <details style="border-bottom:1px solid rgba(11,42,74,.1);padding:20px 0;">
+        <summary style="font-family:var(--fh);font-size:17px;font-weight:700;color:var(--navy);cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;">
           How much does it cost to rent a porta-john in the greater Charlotte area?
           <span style="font-size:20px;flex-shrink:0;color:var(--blue);" aria-hidden="true">+</span>
         </summary>
-        <div style="margin-top:12px;font-size:15px;color:var(--text-mid);line-height:1.7;" itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
-          <p itemprop="text">Carolina Sanitation offers construction site portable restroom rentals starting at <strong>$115 per unit per month</strong> with no delivery or pickup fees (4-month minimum). Weekend event rentals are <strong>$165 for the weekend</strong> plus applicable sales tax.</p>
+        <div style="margin-top:12px;font-size:15px;color:var(--text-mid);line-height:1.7;">
+          <p>Carolina Sanitation offers construction site portable restroom rentals starting at <strong>$115 per unit per month</strong> with no delivery or pickup fees (4-month minimum). Weekend event rentals are <strong>$165 for the weekend</strong> plus applicable sales tax.</p>
         </div>
       </details>
 
-      <details style="border-bottom:1px solid rgba(11,42,74,.1);padding:20px 0;" itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
-        <summary style="font-family:var(--fh);font-size:17px;font-weight:700;color:var(--navy);cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;" itemprop="name">
+      <details style="border-bottom:1px solid rgba(11,42,74,.1);padding:20px 0;">
+        <summary style="font-family:var(--fh);font-size:17px;font-weight:700;color:var(--navy);cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;">
           Do you charge delivery or pickup fees for construction rentals?
           <span style="font-size:20px;flex-shrink:0;color:var(--blue);" aria-hidden="true">+</span>
         </summary>
-        <div style="margin-top:12px;font-size:15px;color:var(--text-mid);line-height:1.7;" itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
-          <p itemprop="text">No. Our construction rental rate of $115 per unit per month includes delivery and pickup — no extra charges. The only requirement is a 4-month minimum commitment.</p>
+        <div style="margin-top:12px;font-size:15px;color:var(--text-mid);line-height:1.7;">
+          <p>No. Our construction rental rate of $115 per unit per month includes delivery and pickup — no extra charges. The only requirement is a 4-month minimum commitment.</p>
         </div>
       </details>
 
-      <details style="border-bottom:1px solid rgba(11,42,74,.1);padding:20px 0;" itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
-        <summary style="font-family:var(--fh);font-size:17px;font-weight:700;color:var(--navy);cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;" itemprop="name">
+      <details style="border-bottom:1px solid rgba(11,42,74,.1);padding:20px 0;">
+        <summary style="font-family:var(--fh);font-size:17px;font-weight:700;color:var(--navy);cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;">
           What areas do you deliver porta-johns to?
           <span style="font-size:20px;flex-shrink:0;color:var(--blue);" aria-hidden="true">+</span>
         </summary>
-        <div style="margin-top:12px;font-size:15px;color:var(--text-mid);line-height:1.7;" itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
-          <p itemprop="text">We serve the greater Charlotte, NC area including <strong>Union County</strong> (Monroe, Indian Trail, Waxhaw, Wesley Chapel, Stallings), <strong>Mecklenburg County</strong> (Charlotte, Huntersville, Matthews, Mint Hill, Cornelius, Davidson), <strong>Cabarrus County</strong> (Concord, Kannapolis, Harrisburg), <strong>Gaston County</strong> (Gastonia, Belmont, Mount Holly), and <strong>Anson County</strong>.</p>
+        <div style="margin-top:12px;font-size:15px;color:var(--text-mid);line-height:1.7;">
+          <p>We serve the greater Charlotte, NC area including <strong>Union County</strong> (Monroe, Indian Trail, Waxhaw, Wesley Chapel, Stallings), <strong>Mecklenburg County</strong> (Charlotte, Huntersville, Matthews, Mint Hill, Cornelius, Davidson), <strong>Cabarrus County</strong> (Concord, Kannapolis, Harrisburg), <strong>Gaston County</strong> (Gastonia, Belmont, Mount Holly), and <strong>Anson County</strong>.</p>
         </div>
       </details>
 
-      <details style="border-bottom:1px solid rgba(11,42,74,.1);padding:20px 0;" itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
-        <summary style="font-family:var(--fh);font-size:17px;font-weight:700;color:var(--navy);cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;" itemprop="name">
+      <details style="border-bottom:1px solid rgba(11,42,74,.1);padding:20px 0;">
+        <summary style="font-family:var(--fh);font-size:17px;font-weight:700;color:var(--navy);cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;">
           Can I book and pay for a porta-john online for my event?
           <span style="font-size:20px;flex-shrink:0;color:var(--blue);" aria-hidden="true">+</span>
         </summary>
-        <div style="margin-top:12px;font-size:15px;color:var(--text-mid);line-height:1.7;" itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
-          <p itemprop="text">You can request a weekend event rental online for $165 for the weekend plus applicable sales tax — just submit your event date and delivery address, and we'll confirm by phone or text. Payment is collected at delivery or pickup, no online payment required. <a href="book.html#event" style="color:var(--blue);font-weight:600;">Request your event now →</a></p>
+        <div style="margin-top:12px;font-size:15px;color:var(--text-mid);line-height:1.7;">
+          <p>You can request a weekend event rental online for $165 for the weekend plus applicable sales tax — just submit your event date and delivery address, and we'll confirm by phone or text. Payment is collected at delivery or pickup, no online payment required. <a href="book.html#event" style="color:var(--blue);font-weight:600;">Request your event now →</a></p>
         </div>
       </details>
 
-      <details style="padding:20px 0;" itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
-        <summary style="font-family:var(--fh);font-size:17px;font-weight:700;color:var(--navy);cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;" itemprop="name">
+      <details style="padding:20px 0;">
+        <summary style="font-family:var(--fh);font-size:17px;font-weight:700;color:var(--navy);cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;">
           How far in advance should I book a portable restroom?
           <span style="font-size:20px;flex-shrink:0;color:var(--blue);" aria-hidden="true">+</span>
         </summary>
-        <div style="margin-top:12px;font-size:15px;color:var(--text-mid);line-height:1.7;" itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
-          <p itemprop="text">For weekend events, we recommend booking at least <strong>3–5 days in advance</strong> to ensure availability. For construction site rentals, contact us as early as possible — ideally a week or more before your project start date — so we can schedule delivery to fit your timeline.</p>
+        <div style="margin-top:12px;font-size:15px;color:var(--text-mid);line-height:1.7;">
+          <p>For weekend events, we recommend booking at least <strong>3–5 days in advance</strong> to ensure availability. For construction site rentals, contact us as early as possible — ideally a week or more before your project start date — so we can schedule delivery to fit your timeline.</p>
         </div>
       </details>
 
@@ -1690,7 +1777,7 @@
 ════════════════════════════════════ -->
 </main>
 
-<footer id="footer" role="contentinfo">
+<footer id="footer">
   <div class="wrap">
     <div class="footer-grid">
 
@@ -1734,7 +1821,7 @@
     </div>
 
     <div class="footer-bottom">
-      <p class="foot-copy">© 2026 Carolina Sanitation · Serving the Greater Charlotte, NC Area · <a href="privacy-policy.html">Privacy Policy</a> · <a href="accessibility-statement.html">Accessibility Statement</a> · Site by <a href="#">Ellis Local</a></p>
+      <p class="foot-copy">© 2026 Carolina Sanitation · Serving the Greater Charlotte, NC Area · <a href="privacy-policy.html">Privacy Policy</a> · <a href="accessibility-statement.html">Accessibility Statement</a> · Site by <a href="https://ellislocal.com">Ellis Local</a></p>
       <p class="foot-copy">Union County · Mecklenburg County · Cabarrus County · Gaston County · Anson County</p>
     </div>
   </div>
