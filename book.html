@@ -435,7 +435,7 @@
 
 <div id="nav-drawer" role="dialog" aria-label="Mobile menu" aria-hidden="true">
   <a href="tel:7049561182" class="drawer-phone"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="ico-inline"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.06 2.18 2 2 0 012.03 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>704-956-1182</a>
-  <a href="sms:+17049561182" class="drawer-text" aria-label="Text 704-956-1182">Text Us</a>
+  <a href="sms:+17049561182" class="drawer-text">Text Us</a>
   <a href="/#services">Services</a>
   <a href="/#areas">Locations</a>
   <a href="book.html">Book Now</a>
@@ -445,7 +445,7 @@
 <div id="nav-backdrop" aria-hidden="true"></div>
 
 <!-- PAGE HEADER -->
-<div class="page-header">
+<header class="page-header">
   <div class="dots" aria-hidden="true"></div>
   <div class="page-header-inner wrap">
     <div class="ph-eyebrow">Reserve a Unit</div>
@@ -457,7 +457,7 @@
       <path d="M0 48 L1440 0 L1440 48 Z" fill="#f7f9fb"/>
     </svg>
   </div>
-</div>
+</header>
 
 <!-- MAIN -->
 <main id="main-content" tabindex="-1" style="padding: 48px 0 80px;">
@@ -465,24 +465,24 @@
 
     <!-- TYPE SELECTOR -->
     <div class="book-tabs" role="tablist" aria-label="What do you need?">
-      <button class="tab-btn active" id="tab-event" role="tab" aria-selected="true" tabindex="0" onclick="setType('event')">
+      <button class="tab-btn active" id="tab-event" role="tab" aria-controls="request-panel" aria-selected="true" tabindex="0" onclick="setType('event')">
         <div class="tab-ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.8 11.3 2 22l10.7-3.79"/><path d="M4 3h.01"/><path d="M22 8h.01"/><path d="M15 2h.01"/><path d="M22 20h.01"/><path d="m22 2-2.24.75a2.9 2.9 0 0 0-1.96 3.12c.1.86-.57 1.63-1.45 1.63h-.38c-.86 0-1.6.6-1.76 1.44L14 10"/><path d="m22 13-.82-.33c-.86-.34-1.82.2-1.98 1.11-.11.7-.72 1.22-1.43 1.22H17"/><path d="m11 2 .33.82c.34.86-.2 1.82-1.11 1.98C9.52 4.9 9 5.52 9 6.23V7"/><path d="M11 13c1.93 1.93 2.83 4.17 2 5-.83.83-3.07-.07-5-2-1.93-1.93-2.83-4.17-2-5 .83-.83 3.07.07 5 2Z"/></svg></div>
         <span class="tab-label">Weekend Event</span>
         <span class="tab-desc">$165 + tax</span>
       </button>
-      <button class="tab-btn" id="tab-construction" role="tab" aria-selected="false" tabindex="-1" onclick="setType('construction')">
+      <button class="tab-btn" id="tab-construction" role="tab" aria-controls="request-panel" aria-selected="false" tabindex="-1" onclick="setType('construction')">
         <div class="tab-ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 18a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v2z"/><path d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5"/><path d="M4 15v-3a6 6 0 0 1 6-6"/><path d="M14 6a6 6 0 0 1 6 6v3"/></svg></div>
         <span class="tab-label">Construction Site</span>
         <span class="tab-desc">$115/mo</span>
       </button>
-      <button class="tab-btn" id="tab-permanent" role="tab" aria-selected="false" tabindex="-1" onclick="setType('permanent')">
+      <button class="tab-btn" id="tab-permanent" role="tab" aria-controls="request-panel" aria-selected="false" tabindex="-1" onclick="setType('permanent')">
         <div class="tab-ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
         <span class="tab-label">Permanent / Other</span>
         <span class="tab-desc">Custom quote</span>
       </button>
     </div>
 
-    <div class="book-layout">
+    <div class="book-layout" id="request-panel" role="tabpanel" aria-labelledby="tab-event">
 
       <!-- Left: dynamic info card -->
       <div class="panel-card">
@@ -591,6 +591,8 @@
           <!-- Honeypot -->
           <input type="checkbox" name="botcheck" class="botcheck" tabindex="-1" autocomplete="off">
 
+          <p style="font-size:13px;color:var(--text-muted);margin-bottom:14px;">Fields marked * are required.</p>
+
           <div class="form-grid" style="margin-bottom:20px;">
             <div class="ff">
               <label for="r-name">Full Name <span class="req" aria-hidden="true">*</span></label>
@@ -692,10 +694,10 @@
             Submit Event Request
           </button>
           <div class="form-status" id="r-status" role="alert" aria-live="polite"></div>
-          <p class="privacy-note">By submitting this form, you agree that Carolina Sanitation may use your information to respond to your request. See our <a href="privacy-policy.html" style="text-decoration:underline;">Privacy Policy</a>.</p>
+          <p class="privacy-note">By submitting this form, you agree that Carolina Sanitation may use your information to respond to your request, including by phone call or text message (message and data rates may apply). See our <a href="privacy-policy.html" style="text-decoration:underline;">Privacy Policy</a>.</p>
         </form>
 
-        <div class="form-success-box" id="r-success" role="alert">
+        <div class="form-success-box" id="r-success" role="alert" tabindex="-1">
           <div class="success-ico" aria-hidden="true"><svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg></div>
           <h3>Request Received!</h3>
           <p>We'll review your request and reach out to confirm — usually within a few hours during business hours. You can also call us anytime at <a href="tel:7049561182" style="color:var(--blue);font-weight:600">704-956-1182</a>.</p>
@@ -730,11 +732,11 @@
 
 <!-- MOBILE STICKY BAR -->
 <div id="mob-bar" role="navigation" aria-label="Quick actions">
-  <a href="tel:7049561182" class="mob-call" aria-label="Call 704-956-1182">
+  <a href="tel:7049561182" class="mob-call">
     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.06 2.18 2 2 0 012.03 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
     Call Us
   </a>
-  <a href="sms:+17049561182" class="mob-call" aria-label="Text 704-956-1182"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" stroke-width="2.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+  <a href="sms:+17049561182" class="mob-call"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" stroke-width="2.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
     Text Us
   </a>
   <a href="book.html" class="mob-book" aria-label="Book now">
@@ -805,6 +807,8 @@
     document.getElementById('tab-' + type).classList.add('active');
     document.getElementById('tab-' + type).setAttribute('aria-selected', 'true');
     document.getElementById('tab-' + type).setAttribute('tabindex', '0');
+
+    document.getElementById('request-panel').setAttribute('aria-labelledby', 'tab-' + type);
 
     document.querySelectorAll('.type-block').forEach(b => b.classList.toggle('active', b.dataset.typePanel === type));
     document.querySelectorAll('.extra-block').forEach(b => b.classList.toggle('active', b.dataset.extra === type));
@@ -877,6 +881,7 @@
         form.style.display = 'none';
         success.style.display = 'block';
         status.style.display = 'none';
+        success.focus();
       } catch (err) {
         status.textContent = 'Something went wrong. Please call us at 704-956-1182 or try again.';
         status.className = 'form-status error';

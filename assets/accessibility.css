@@ -28,3 +28,31 @@
     transition-duration: .001ms !important;
   }
 }
+
+/* Focus ring with at least 3:1 contrast on both white and navy */
+:where(a, button, input, select, textarea, summary):focus-visible { outline-color: #b45309; }
+.skip-link:focus { outline-color: #b45309; }
+.ff input:focus-visible, .ff select:focus-visible, .ff textarea:focus-visible { outline: 3px solid #b45309; outline-offset: 2px; }
+
+/* Form field borders need 3:1 contrast to be visible as controls */
+.ff input, .ff select, .ff textarea { border-color: #6b8299; }
+
+/* Links inside running text must not rely on color alone */
+main p a:not([class]), main li a:not([class]), footer p a, .foot-copy a { text-decoration: underline !important; }
+
+/* A closed mobile menu must not be reachable by keyboard or screen reader */
+#nav-drawer { transition-property: transform, opacity; }
+#nav-drawer[aria-hidden="true"] { visibility: hidden; }
+
+/* Reflow down to 320px without pushing the menu button off screen */
+.book-layout > *, .form-grid > * { min-width: 0; }
+@media (max-width: 420px) {
+  #nav .nav-inner { gap: 10px !important; }
+  #nav .nav-right { gap: 6px !important; }
+  #nav .nav-logo img { width: 124px !important; height: auto !important; }
+  #nav .nav-right > a[href$="book.html"], #nav .nav-right > a.btn { padding: 10px 14px !important; font-size: 13px !important; white-space: nowrap; }
+  .panel-card { padding-left: 20px !important; padding-right: 20px !important; }
+}
+
+/* The captcha frame is a fixed 302px; scale it to fit narrow phones */
+@media (max-width: 420px) { .h-captcha iframe { zoom: .75; } }
