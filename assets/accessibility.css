@@ -32,6 +32,7 @@
 /* Focus ring with at least 3:1 contrast on both white and navy */
 :where(a, button, input, select, textarea, summary):focus-visible { outline-color: #b45309; }
 .skip-link:focus { outline-color: #b45309; }
+.ff input:focus-within, .ff input:focus, .ff select:focus, .ff textarea:focus,
 .ff input:focus-visible, .ff select:focus-visible, .ff textarea:focus-visible { outline: 3px solid #b45309; outline-offset: 2px; }
 
 /* Form field borders need 3:1 contrast to be visible as controls */
@@ -56,3 +57,6 @@ main p a:not([class]), main li a:not([class]), footer p a, .foot-copy a { text-d
 
 /* The captcha frame is a fixed 302px; scale it to fit narrow phones */
 @media (max-width: 420px) { .h-captcha iframe { zoom: .75; } }
+
+/* Darker hero price cards so their small text reaches 4.5:1 over the photo */
+#hero .hero-card { background-color: rgba(7, 27, 46, .72); }

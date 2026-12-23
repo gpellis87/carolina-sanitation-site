@@ -365,6 +365,10 @@
     /* botcheck (honeypot) */
     .botcheck { display: none !important; }
 
+    .consent { display: flex; gap: 10px; align-items: flex-start; font-size: 13px; color: var(--text-mid); margin-bottom: 16px; }
+    .consent input { width: 24px; height: 24px; flex-shrink: 0; }
+    .consent a { color: var(--blue); text-decoration: underline; }
+
     /* privacy note */
     .privacy-note { font-size: 12px; color: var(--text-muted); margin-top: 12px; line-height: 1.5; }
     .privacy-note a { color: var(--blue); }
@@ -440,6 +444,7 @@
   <a href="/#areas">Locations</a>
   <a href="book.html">Book Now</a>
   <a href="privacy-policy.html">Privacy Policy</a>
+  <a href="terms.html">Terms of Service</a>
   <a href="accessibility-statement.html">Accessibility Statement</a>
 </div>
 <div id="nav-backdrop" aria-hidden="true"></div>
@@ -688,13 +693,18 @@
             </div>
           </div>
 
+          <div class="consent">
+            <input type="checkbox" id="r-consent" name="consent" value="Agreed to Terms and Privacy Policy; OK to call or text about this request" required>
+            <label for="r-consent">I agree to the <a href="terms.html">Terms of Service</a> and <a href="privacy-policy.html">Privacy Policy</a>, and to be called or texted about this request. <span aria-hidden="true">*</span></label>
+          </div>
+
           <div class="h-captcha" data-captcha="true"></div>
 
           <button type="submit" class="btn btn-primary btn-lg btn-full" id="r-submit">
             Submit Event Request
           </button>
           <div class="form-status" id="r-status" role="alert" aria-live="polite"></div>
-          <p class="privacy-note">By submitting this form, you agree that Carolina Sanitation may use your information to respond to your request, including by phone call or text message (message and data rates may apply). See our <a href="privacy-policy.html" style="text-decoration:underline;">Privacy Policy</a>.</p>
+          <p class="privacy-note">We use what you enter only to answer your request, arrange and provide your rental, keep business records and block spam. We do not sell it. Message and data rates may apply to texts.</p>
         </form>
 
         <div class="form-success-box" id="r-success" role="alert" tabindex="-1">
@@ -723,7 +733,7 @@
     <p style="font-size:13px;color:rgba(255,255,255,.65);">
       © 2026 Carolina Sanitation · Serving the Greater Charlotte, NC Area ·
       <a href="/" style="color:rgba(255,255,255,.5);text-decoration:underline;">Home</a> ·
-      <a href="privacy-policy.html" style="color:rgba(255,255,255,.5);text-decoration:underline;">Privacy Policy</a> ·
+      <a href="privacy-policy.html" style="color:rgba(255,255,255,.5);text-decoration:underline;">Privacy Policy</a> · <a href="terms.html" style="color:rgba(255,255,255,.5);text-decoration:underline;">Terms of Service</a> ·
       <a href="accessibility-statement.html" style="color:rgba(255,255,255,.5);text-decoration:underline;">Accessibility Statement</a> ·
       Site by <a href="https://ellislocal.com" style="color:rgba(255,255,255,.5);text-decoration:underline;">Ellis Local</a>
     </p>
